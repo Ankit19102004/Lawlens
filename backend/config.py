@@ -51,10 +51,10 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Google Cloud API Configuration
-GOOGLE_API_KEY = os.getenv('GOOGLE_API_KEY', 'your-api-key-here')
+GOOGLE_API_KEY = os.getenv('GOOGLE_API_KEY', 'AIzaSyAHRvWOhTUliKuarYkQbmYTVlsnv-FxNys')
 
 # Flask Configuration
-SECRET_KEY = os.getenv('SECRET_KEY', 'your-secret-key-here')
+SECRET_KEY = os.getenv('SECRET_KEY', 'b1ce3f53e0ef70564b4b8fa8a4aad34de21987f151bca587867f83e3c9ce5aea')
 DEBUG = os.getenv('DEBUG', 'True').lower() == 'true'
 
 # CORS Configuration
@@ -73,6 +73,6 @@ UPLOAD_FOLDER = 'uploads'
 ALLOWED_EXTENSIONS = {'txt', 'pdf', 'doc', 'docx'}
 
 # AI Model Configuration
-MODEL_NAME = 'gemini-pro'
+MODEL_NAME = 'gemini-2.5-flash'
 MAX_TOKENS = 4000
 TEMPERATURE = 0.3
